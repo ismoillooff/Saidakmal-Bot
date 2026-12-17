@@ -1,0 +1,25 @@
+{
+  "id": "saidakmal",
+  "kind": "standalone",
+  "name": {"uz": "Saidakmal", "ru": "Saidakmal"},
+  "description": {
+    "uz": "saidakmal.nyrosoft.uz mini app'ini ochuvchi bot",
+    "ru": "Бот, открывающий мини-приложение saidakmal.nyrosoft.uz"
+  },
+  "units": ["saidakmal-bot.service"],
+  "components": [
+    {
+      "id": "saidakmal-bot",
+      "kind": "bot",
+      "icon": "bot",
+      "criticality": "normal",
+      "name": {"uz": "Telegram bot", "ru": "Telegram-бот"},
+      "description": {"uz": "@SaidakmalHisobotBot", "ru": "@SaidakmalHisobotBot"},
+      "checks": [
+        {"type": "systemd", "unit": "saidakmal-bot.service"},
+        {"type": "telegram", "unit": "saidakmal-bot.service"}
+      ],
+      "added": "2026-11-30"
+    }
+  ]
+}

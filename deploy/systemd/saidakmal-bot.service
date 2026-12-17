@@ -1,0 +1,13 @@
+[Unit]
+Description=Saidakmal bot (@SaidakmalHisobotBot, saidakmal.nyrosoft.uz mini app)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/root/Telegram-Bots/Saidakmal
+ExecStart=/root/Telegram-Bots/Saidakmal/venv/bin/python bot.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
